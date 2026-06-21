@@ -33,7 +33,8 @@ modalButton.addEventListener("click", (e) => {
 });
 
 const subscribeButton = document.querySelector("#subscribe");
-subscribeButton.addEventListener("click", () => {
+subscribeButton.addEventListener("click", (e) => {
+  e.preventDefault()
   subscribeBackdrop.style.visibility = "visible";
   subscribeBackdrop.style.opacity = "1";
 });
