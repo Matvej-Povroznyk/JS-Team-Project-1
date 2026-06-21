@@ -1,0 +1,123 @@
+:root {
+    --font-family: "Montserrat Alternates", sans-serif;
+    --font-weight: 400;
+
+    --good-color: #039900;
+    --bad-color: #990000;
+
+    --color-black: #000000;
+    --color-white: #ffffff;
+
+    --modal-bg: #fff;
+
+    --input-background-color: #d7d7d7;
+    --input-shadow: 3px 3px 0px 0px #00000040;
+
+    --bg-color: #ffffff;
+    --text-color: #000000;
+
+    --logo-fill: #000;
+
+    --section-divider-color: #000000;
+
+    --calc-bg-color: #000;
+    --calc-text-color: #fff;
+
+    --menu-bg-color: #ffffff;
+    --menu-border-color: #000000;
+
+    --card-bg-color: #000000;
+    --card-text-color: #ffffff;
+
+    --slider-btn-color: #000;
+    --slider-bar-color: #d9d9d9;
+    --slider-bar-active-color: #797979;
+
+    --field-border-color: #000000;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-family);
+    font-weight: var(--font-weight);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+body.dark-theme {
+    --bg-color: #1e1e1e;
+    --text-color: #ffffff;
+
+    --logo-fill: #fff;
+
+    --section-divider-color: #fff;
+
+    --calc-bg-color: #fff;
+    --calc-text-color: #000;
+
+    --menu-bg-color: #2d2d2d;
+    --menu-border-color: #ffffff;
+
+    --card-bg-color: #ffffff;
+    --card-text-color: #000000;
+
+    --slider-btn-color: #fff;
+    --slider-bar-color: #555555;
+    --slider-bar-active-color: #ffffff;
+
+    --field-border-color: #ffffff;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    width: 1090px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.section-divider {
+    width: 536px;
+    height: 1px;
+    background-color: var(--section-divider-color);
+    margin-top: 36px;
+    margin-bottom: 36px;
+}
+
+h1 {
+    font-weight: inherit;
+    font-size: 24px;
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+#searchBtn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    cursor: pointer;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    background: var(--color-black);
+    width: 35px;
+    height: 35px;
+}
+
+#searchBtn svg {
+    width: 15px;
+    height: 15px;
+}

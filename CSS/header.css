@@ -1,0 +1,120 @@
+.header {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    display: flex;
+    position: relative;
+}
+
+.header__nav {
+    display: flex;
+    align-items: center;
+}
+
+.header__logo {
+    width: 93px;
+    height: 38.15px;
+    color: var(--logo-fill);
+}
+
+.nav__list {
+    display: flex;
+    gap: 50px;
+    margin-left: 81px;
+}
+
+.nav__item {
+    font-size: 12px;
+    user-select: none;
+    cursor: pointer;
+}
+
+.nav__item--dropdown {
+    position: relative;
+}
+
+.nav__item--dropdown::after {
+    content: "˅";
+    margin-left: 8px;
+    width: 5px;
+    height: 9px;
+}
+
+.game-types-menu {
+    visibility: hidden;
+    opacity: 0;
+    border: 1px solid var(--menu-border-color);
+    border-top: none;
+    width: 160px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    position: absolute;
+    top: 100%;
+    left: -30%;
+    background-color: var(--menu-bg-color);
+    overflow: hidden;
+    transition: visibility 0.3s ease, opacity 0.3s ease;
+}
+
+.game-types-menu.active {
+    visibility: visible;
+    opacity: 1;
+}
+
+.game-types__list {
+    display: flex;
+    flex-direction: column;
+}
+
+.game__types-item {
+    font-size: 12px;
+    text-align: center;
+    padding: 10px 39px;
+    user-select: none;
+    transition: background 0.3s ease
+}
+
+.game__types-item:hover {
+    background: var(--input-background-color) ;
+}
+
+.header__user {
+    margin-left: 330px;
+    display: flex;
+    align-items: center;
+    gap: 51px;
+}
+
+.user__welcome-msg {
+    font-size: 12px;
+
+}
+
+
+.header__theme-switch {
+    width: 40px;
+    height: 20px;
+    background: #7A7A7A;
+    border-radius: 10px;
+    position: relative;
+    cursor: pointer;
+}
+.header__theme-switch::before {
+    content: "";
+    width: 20px;
+    height: 20px;
+    background: url("../img/header/theme_light.png"), #fff;
+    background-position: center;
+    border-radius: 50%;
+    position: absolute;
+    border: 1px solid var(--color-black);
+    transition: right 0.3s ease, background 0.3s ease;
+    right: 50%;
+}
+
+.header__theme-switch--dark::before {
+    background: url("../img/header/theme_dark.png"), #000;
+    background-position: center;
+    position: absolute;
+    right: 0;
+}
+

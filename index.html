@@ -4,12 +4,332 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Інтерактивні ігри</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+            rel="stylesheet"
+        />
         <link rel="stylesheet" href="./CSS/base.css" />
+        <link rel="stylesheet" href="./CSS/modal.css" />
+        <link rel="stylesheet" href="./CSS/header.css" />
         <link rel="stylesheet" href="./CSS/matvii.css" />
         <link rel="stylesheet" href="./CSS/tymofii.css" />
+        <link rel="stylesheet" href="./CSS/footer.css" />
     </head>
     <body>
-        <script src="./JS/matvii.js" type="module"></script>
-        <script src="./JS/tymofii.js" type="module"></script>
+        <div class="backdrop">
+            <div class="modal">
+                <div class="modal__close">&Cross;</div>
+                <p class="modal__text">
+                    Привіт! Ви потрапили на сайт інтерактивних ігор та завдань
+                    Надіємось, що вам сподобається і ви отримаєте позитивні
+                    емоції! Бажаємо Вам гарно провести час!
+                </p>
+                <form class="modal__form">
+                    <label class="modal__label">
+                        <span class="modal__label-text"
+                            >Введіть своє ім'я:</span
+                        >
+                        <input
+                            type="text"
+                            class="modal__input"
+                            placeholder="Ваше ім'я..."
+                        />
+                        <button type="submit" class="modal__button">
+                            Зберегти
+                        </button>
+                    </label>
+                </form>
+            </div>
+        </div>
+        <header class="container header">
+            <svg class="header__logo">
+                <use href="./img/logo.svg"></use>
+            </svg>
+            <nav class="header__nav">
+                <ul class="nav__list">
+                    <li class="nav__item nav__item--dropdown">
+                        Інтерактив
+                        <div class="game-types-menu">
+                            <ul class="game-types__list">
+                                <li class="game__types-item">Числовий</li>
+                                <li class="game__types-item">Ігровий</li>
+                                <li class="game__types-item">Ознайомчий</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#ourTeam">Наша Команда</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contacts">Контакти</a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="header__user">
+                <div class="header__theme-switch"></div>
+                <p class="user__welcome-msg">Вітаємо, <span>User</span>!</p>
+            </div>
+        </header>
+        <main>
+            <h1>Популярні інтерактивні ігри</h1>
+            <div class="container section-divider"></div>
+            <section class="container leap-year-game">
+                <h2 class="leap-year-game__title">
+                    Перевір в який рік ти народився
+                </h2>
+                <div class="leap-year-game__content">
+                    <div>
+                        <input
+                            type="number"
+                            placeholder="Введіть рік народження"
+                        />
+                        <button id="searchBtn">
+                            <svg>
+                                <use href="./img/search.svg"></use>
+                            </svg>
+                        </button>
+                    </div>
+                    <p class="leap-year-game__result"></p>
+                </div>
+            </section>
+            <div class="container section-divider"></div>
+            <section class="guess-section">
+                <div class="container guess-container">
+                    <h2 class="guess-title">
+                        Вгадай число, яке загадав комп’ютер
+                    </h2>
+                    <div class="guess-box">
+                        <input
+                            class="guess-input"
+                            id="userGuess"
+                            placeholder="Введіть число"
+                        />
+                        <button class="guess-btn" id="searchBtn">
+                            <svg>
+                                <use href="./img/search.svg"></use>
+                            </svg>
+                        </button>
+                        <div class="message" id="message"></div>
+                    </div>
+                </div>
+            </section>
+            <div class="container section-divider"></div>
+            <section class="container rps-game">
+                <h2 class="rps-game__title">Камінь - ножиці - папір</h2>
+                <div class="rps-game__play">
+                    <div class="rps-game__buttons">
+                        <button class="rps-game__button" data-choice="rock">
+                            <img src="./img/rps/rock.jpg" alt="Камінь" />
+                        </button>
+                        <button class="rps-game__button" data-choice="scissors">
+                            <img src="./img/rps/scissors.jpg" alt="Ножиці" />
+                        </button>
+                        <button class="rps-game__button" data-choice="paper">
+                            <img src="./img/rps/paper.jpg" alt="Папір" />
+                        </button>
+                    </div>
+                    <p class="rps-game__result"></p>
+                </div>
+                <div class="rps-game__score">
+                    <h3>Рахунок:</h3>
+                    <span class="rps-game__score--computer">
+                        Комп'ютер - <span>0</span>
+                    </span>
+                    <span class="rps-game__score--you">
+                        Ви - <span>0</span>
+                    </span>
+                </div>
+                <div class="rps-game__computer-choice">Варіант комп'ютера</div>
+            </section>
+            <div class="container section-divider"></div>
+            <section class="container calculator">
+                <h2 class="calculator__title">Калькулятор</h2>
+                <div class="calculator__content">
+                    <input
+                        type="number"
+                        class="calculator__number"
+                        placeholder="Введіть число"
+                    />
+                    <div class="calculator__operator">
+                        <button class="calculator__operator-button" data-op="+">
+                            +
+                        </button>
+                        <button class="calculator__operator-button" data-op="-">
+                            -
+                        </button>
+                        <button class="calculator__operator-button" data-op="*">
+                            *
+                        </button>
+                        <button class="calculator__operator-button" data-op="/">
+                            /
+                        </button>
+                    </div>
+                    <input
+                        type="number"
+                        class="calculator__number"
+                        placeholder="Введіть число"
+                    />
+                    <button class="calculator__calculate-button">=</button>
+                    <input
+                        type="text"
+                        class="calculator__result"
+                        disabled
+                        placeholder="Результат"
+                    />
+                </div>
+            </section>
+            <div class="container section-divider"></div>
+            <section class="calculator-time">
+                <h2 class="time-title">Калькулятор часу</h2>
+                <div class="container time-calculator">
+                    <div class="time-box">
+                        <input
+                            class="time-input"
+                            type="text"
+                            id="secondsInput"
+                            placeholder="Введіть число"
+                            min="0"
+                        />
+                        <button class="time-btn" id="searchBtn">
+                            <svg>
+                                <use href="./img/search.svg"></use>
+                            </svg>
+                        </button>
+                        <span class="time-dots"
+                            >.....................................</span
+                        >
+                        <div class="time-result" id="timeResult">
+                            0 дн. 00:00:00
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <div class="container section-divider"></div>
+            <section class="football">
+                <div class="container football-container">
+                    <h2 class="football-title">Футбол</h2>
+                    <div class="football-field" id="field">
+                        <img src="./img/ball.png" class="ball" id="ball" />
+                    </div>
+                </div>
+            </section>
+            <div class="container section-divider"></div>
+            <section class="three-number">
+                <h2 class="three-number-title">Введіть 3 числа</h2>
+
+                <div class="container numbers-container">
+                    <div class="numbers-inputs">
+                        <input
+                            class="three-number-input"
+                            type="text"
+                            id="thr-num-1"
+                            placeholder="Введіть число"
+                        />
+                        <input
+                            class="three-number-input"
+                            type="text"
+                            id="thr-num-2"
+                            placeholder="Введіть число"
+                        />
+                        <input
+                            class="three-number-input"
+                            type="text"
+                            id="thr-num-3"
+                            placeholder="Введіть число"
+                        />
+                    </div>
+
+                    <p class="biggest-number">
+                        Найбільше число, яке ви ввели - (число)
+                    </p>
+                </div>
+            </section>
+            <div class="container section-divider"></div>
+            <section class="our-team" id="ourTeam">
+                <div class="container">
+                    <h2 class="our-team__title">Наша команда</h2>
+                    <button class="team-slider__btn team-slider__btn--prev">
+                        &#10094;
+                    </button>
+                    <ul class="our-team__list students__list">
+                        <li class="student__card student--matvii">
+                            <img src="./img/ourTeam/matvii.jpg" alt="Matvii" />
+                            <div class="student__info">
+                                <h3 class="student__name">Матвій</h3>
+                                <p class="student__work">
+                                    Виконав верстку таких секцій як: "Leap
+                                    Year", "RPS (Rock, Paper, Scissors)",
+                                    "Calculator", "Our Team"
+                                </p>
+                            </div>
+                        </li>
+                        <li class="student__card">
+                            <img
+                                src="./img/ourTeam/tymofii.jpg"
+                                alt="Tymofii"
+                            />
+                            <div class="student__info">
+                                <h3 class="student__name">Тимофій</h3>
+                                <p class="student__work">
+                                    Виконав верстку таких секцій як: "Guess the
+                                    Number", "Time Calculator", "Three Numbers",
+                                    "Football"
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                    <button class="team-slider__btn team-slider__btn--next">
+                        &#10095;
+                    </button>
+                    <div class="team-slider__bars"></div>
+                </div>
+            </section>
+        </main>
+        <div class="subscribe__backdrop">
+            <div class="subscribe__modal">
+                <div class="subscribe__modal-close">&Cross;</div>
+                <p>Дякую за підписку!</p>
+            </div>
+        </div>
+        <footer class="container footer">
+            <svg class="footer__logo">
+                <use href="./img/logo.svg"></use>
+            </svg>
+            <div class="footer__contacts" id="contacts">
+                <span>Тел: +38 (123) 456 78 90</span>
+                <span>E-Mail: codingmagic@gmail.com</span>
+                <span>Facebook: CodingMagic</span>
+                <span>Twitter: CodingMagic</span>
+                <span>Instagram: CodingMagic</span>
+            </div>
+            <form class="subscribe">
+                <div class="subscribe__content">
+                    <input type="email" placeholder="Ваша ел. адреса..." />
+                    <button type="submit" id="subscribe">Підписатись</button>
+                </div>
+                <p class="subscribe__message">
+                    *Підписавшись, Ви зможете ортимувати інформаццію про новинки
+                    на сайті
+                </p>
+            </form>
+        </footer>
+
+        <script src="./JS/modal.js"></script>
+        <script src="./JS/themeSwitcher.js"></script>
+        <script src="./JS/matvii/elements.js"></script>
+        <script src="./JS/matvii/leapYearGame.js"></script>
+        <script src="./JS/matvii/rpsGame.js"></script>
+        <script src="./JS/matvii/calculator.js"></script>
+        <script src="./JS/matvii/helperFunctions.js"></script>
+        <script src="./JS/matvii/ourTeam.js"></script>
+
+        <script src="./JS/tymofii/guess-the-number.js" type="module"></script>
+        <script src="./JS/tymofii/time-calculator.js" type="module"></script>
+        <script src="./JS/tymofii/football.js"></script>
+        <script src="./JS/tymofii/three-numbers.js"></script>
+
+        <script src="./JS/headerDropdown.js"></script>
     </body>
 </html>

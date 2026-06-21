@@ -1,0 +1,179 @@
+.guess-section {
+    display: flex;
+    justify-content: center;
+}
+
+.guess-container {
+    gap: 36px;
+    width: 720px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.guess-box {
+    position: relative;
+    display: flex;
+    gap: 149px;
+}
+
+.guess-title {
+    text-align: center;
+    font-size: 16px;
+    font-weight: inherit;
+}
+
+.guess-input {
+    box-shadow: var(--input-shadow);
+    background: var(--input-background-color);
+    width: 150px;
+    height: 35px;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 45px 10px 10px;
+    outline: none;
+    font-size: 16px;
+}
+
+.guess-btn {
+    position: absolute;
+    left: 115px;
+    bottom: 0;
+}
+
+.message {
+    position: absolute;
+    right: 0;
+    font-size: 12px;
+    display: flex;
+    align-self: center;
+}
+
+.time-calculator {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+}
+
+.time-box {
+    width: 576px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 33px;
+}
+
+.time-title {
+    text-align: center;
+    color: var(--text-color);
+    font-size: 16px;
+    font-weight: inherit;
+    margin-bottom: 36px;
+}
+
+.time-input {
+    width: 150px;
+    border-radius: 20px;
+    padding: 10px;
+    padding-right: 45px;
+    background: var(--input-background-color);
+    border: none;
+    box-shadow: var(--input-shadow);
+}
+
+.time-input::placeholder {
+    font-family: var(--font-family);
+    font-weight: var(--font-weight);
+    font-size: 12px;
+}
+
+.time-btn {
+    position: absolute;
+    left: 115px;
+}
+
+.time-result {
+    font-size: 12px;
+    color: var(--color-black);
+}
+
+.football-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.football-title {
+    font-weight: inherit;
+    font-size: 16px;
+    margin-bottom: 36px;
+}
+
+.football-field {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    width: 720px;
+    height: 250px;
+    background-color: #5cb85c;
+    border: 2px solid var(--field-border-color);
+    border-radius: 40px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.ball {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    left: 100px;
+    top: 100px;
+    pointer-events: none;
+    transition:
+        left 0.1s ease-out,
+        top 0.1s ease-out;
+    border-radius: 50%;
+}
+
+.numbers-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 38px;
+}
+
+.numbers-inputs {
+    display: flex;
+    gap: 36px;
+}
+
+.three-number-title {
+    text-align: center;
+    font-weight: inherit;
+    font-size: 16px;
+    color: var(--text-color);
+    margin-bottom: 36px;
+}
+
+.three-number-input {
+    width: 135px;
+    height: 35px;
+    padding: 10px 20px;
+    gap: 10px;
+    border-radius: 20px;
+    background: var(--input-background-color);
+    border: none;
+    outline: none;
+    box-shadow: var(--input-shadow);
+}
+
+.three-number-input::placeholder {
+    color: #7e7e7e;
+}
+
+.biggest-number {
+    font-size: 12px;
+    color: var(--text-color);
+}

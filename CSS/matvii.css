@@ -1,0 +1,304 @@
+.leap-year-game,
+.guess-section,
+.rps-game {
+    width: 576px;
+    margin: 0 auto;
+}
+
+.leap-year-game__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+.leap-year-game__content > div {
+    position: relative;
+}
+
+.leap-year-game__content input {
+    background-color: var(--input-background-color);
+    padding: 10px 45px 10px 10px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    box-shadow: var(--input-shadow);
+}
+
+.leap-year-game__content input::placeholder,
+.guess-input::placeholder {
+    font-family: var(--font-family);
+    font-weight: var(--font-weight);
+    font-size: 12px;
+}
+
+.leap-year-game__content input::-webkit-outer-spin-button,
+.leap-year-game__content input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.leap-year-game__content #searchBtn {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.leap-year-game__title {
+    font-weight: inherit;
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.leap-year-game__result {
+    font-size: 12px;
+}
+
+.leap-year-game__result.is-leap-year {
+    color: var(--good-color);
+}
+
+.leap-year-game__result.is-not-leap-year {
+    color: var(--bad-color);
+}
+
+.rps-game {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 36px;
+
+    position: relative;
+}
+
+.rps-game__title {
+    font-weight: inherit;
+    font-size: 16px;
+    text-align: center;
+}
+
+.rps-game__play {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 36px;
+}
+
+.rps-game__buttons {
+    display: flex;
+    gap: 38px;
+}
+
+.rps-game__button {
+    border: none;
+    cursor: pointer;
+    width: 60px;
+    height: 60px;
+    background: var(--color-black);
+    border-radius: 20px;
+}
+
+.rps-game__button img {
+    width: 40px;
+    height: 40px;
+}
+
+.rps-game__result {
+    font-size: 12px;
+}
+
+.rps-game__result--win {
+    color: var(--good-color);
+}
+
+.rps-game__result--lose {
+    color: var(--bad-color);
+}
+
+.rps-game__score,
+.rps-game__score > h3 {
+    font-weight: inherit;
+    font-size: 12px;
+    line-height: 1.7;
+}
+.rps-game__score {
+    position: absolute;
+    top: 50%;
+    right: -50px;
+    transform: translateY(-50%);
+
+    display: flex;
+    flex-direction: column;
+}
+
+.rps-game__computer-choice {
+    font-size: 12px;
+    background: var(--card-bg-color);
+    color: var(--card-text-color);
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.calculator {
+    width: 629px;
+}
+
+.calculator__title {
+    font-weight: inherit;
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.calculator__content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 38px;
+}
+
+.calculator__number {
+    width: 135px;
+    height: 35px;
+    background: var(--input-background-color);
+    border: none;
+    outline: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    box-shadow: var(--input-shadow);
+}
+
+.calculator__number::-webkit-inner-spin-button,
+.calculator__number::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+}
+
+.calculator__number::placeholder,
+.calculator__result::placeholder {
+    font-family: var(--font-family);
+    font-weight: var(--font-weight);
+    font-size: 12px;
+}
+
+.calculator__result {
+    width: 118px;
+    height: 35px;
+}
+
+.calculator__number,
+.calculator__result {
+    padding: 10px 15px;
+    background: var(--input-background-color);
+    border: none;
+    outline: none;
+    border-radius: 20px;
+}
+
+.calculator__result::placeholder {
+    text-align: center;
+}
+
+.calculator__operator {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    align-items: center;
+}
+
+.calculator__operator-button,
+.calculator__calculate-button {
+    background-color: var(--calc-bg-color);
+    color: var(--calc-text-color);
+    border: none;
+    outline: none;
+    padding: 5px 10px;
+    border-radius: 20px;
+    box-shadow: var(--input-shadow);
+    cursor: pointer;
+}
+
+.our-team__title {
+    font-weight: inherit;
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.our-team {
+    position: relative;
+}
+
+.student__card {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.student__card--active {
+    display: flex;
+}
+
+.student__card > img {
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+}
+
+.student__info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.student__name {
+    font-weight: inherit;
+    font-size: 14px;
+    text-align: center;
+}
+
+.student__work {
+    font-size: 12px;
+}
+
+.team-slider__btn {
+    position: absolute;
+    width: 50px;
+    height: 100px;
+    font-size: 80px;
+    top: 100px;
+    background: transparent;
+    border: none;
+    color: var(--slider-btn-color);
+}
+
+.team-slider__btn--prev {
+    left: 200px;
+}
+
+.team-slider__btn--next {
+    right: 200px;
+}
+
+.team-slider__bars {
+    display: flex;
+    justify-self: center;
+    gap: 6px;
+    margin-top: 24px;
+}
+
+.team-slider__bar {
+    width: 19px;
+    height: 3px;
+    background: var(--slider-bar-color);
+    border-radius: 20px;
+    transition:
+        background 0.2s ease,
+        width 0.2s ease;
+}
+
+.team-slider__bar--active {
+    background: var(--slider-bar-active-color);
+    width: 30px;
+}
